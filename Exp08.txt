@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Frame Layout - Exp06 & Exp07</title>
+</head>
+<frameset cols="50%,50%">
+    <frame src="Exp06.html" name="leftFrame">
+    <frame src="Exp07.html" name="rightFrame">
+    <noframes>
+        <body>Your browser does not support frames.</body>
+    </noframes>
+</frameset>
+</html>
